@@ -1,5 +1,15 @@
 # AstrBot · OpenAI 兼容 & 多入口治理分支
 
+> [!WARNING]
+> **本仓库已暂停维护，开发重心已转向新项目。**
+>
+> 后续投入在 **[YLHhhh123/astrbot-home-agent](https://github.com/YLHhhh123/astrbot-home-agent)** ——
+> 它延续本分支的全部 9 个内核改造，并额外提供「家庭 Agent」配套套件
+> （常驻 DSH 执行后端、长期记忆、工具调用、7 个配套插件）。
+>
+> 本仓库保留只读存档，不再接受新功能与常规修复。
+> 迁移说明见新仓库的 [`FORK.md`](https://github.com/YLHhhh123/astrbot-home-agent/blob/main/FORK.md)。
+
 > **非官方改版分支 / Unofficial Fork**
 >
 > 本仓库是 [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) 的非官方分支，
