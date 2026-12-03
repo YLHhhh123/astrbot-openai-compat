@@ -1,5 +1,12 @@
 # AstrBot Fork — Change List & Disclaimer
 
+> [!WARNING]
+> **Archived / 已归档。** This fork is frozen; active development moved to
+> **personal agent development** in a separate project that does not modify the
+> host source tree. The 9 modules below stay readable as reference — their problem
+> definitions carried over, their implementations did not.
+> See the README section [「转向个人 Agent 开发」](README.md#转向个人-agent-开发).
+
 **[中文说明见下方](#中文说明)**
 
 ---
@@ -46,20 +53,23 @@ See [Detailed changes](#详细改动) below, or the full [README.md](README.md).
 - **基线版本**：v4.28.2（commit `3c7adaf`）
 - **开源协议**：GNU AGPL-3.0（**保持不变**，见 [LICENSE](LICENSE)，原作者版权声明完整保留）
 - **官方文档**：https://astrbot.app
+- **状态**：**已冻结**，开发转向个人 Agent 开发（见 [README.md](README.md#转向个人-agent-开发)）
 
 ### ⚠️ 免责声明
 
 1. **本分支非官方**，与 AstrBot 团队无关，未经过上游审核。
-2. 已在生产服务器上长期运行（421 项自动化测试通过），但**部分模块仍有未接线或已知缺陷**，
+2. **本分支已停止维护**，不再跟进上游、不再修复问题。本文档仅为存档。
+3. 已在生产服务器上长期运行（421 项自动化测试通过），但**部分模块仍有未接线或已知缺陷**，
    详见 [README.md](README.md) 各章节的「已知限制」。
-3. **请勿将本分支的问题反馈到上游仓库**。本分支相关问题请在本仓库提 issue。
-4. 使用本分支造成的一切后果由使用者自行承担。
+4. **请勿将本分支的问题反馈到上游仓库。** 本仓库也不再受理 issue。
+5. 使用本分支造成的一切后果由使用者自行承担。
 
 ---
 
 ## Branches / 分支
 
-`v4.28.2` 是本仓库唯一维护的分支，也是默认分支，包含全部 9 个模块。
+`v4.28.2` 是本仓库的唯一分支，包含全部 9 个模块，现已冻结。
+`main` 只承载文档与归档说明。
 
 ---
 
